@@ -1,0 +1,10 @@
+[
+  {
+    "elementType": "geometry",
+    "stylers": [{ "color": "#ffffff" }]
+  },
+  {
+    "elementType": "labels.text.fill",
+    "stylers": [{ "color": "#000000" }]
+  }
+]

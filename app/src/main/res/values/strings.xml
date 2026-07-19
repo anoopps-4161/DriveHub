@@ -1,0 +1,7 @@
+<resources>
+    <string name="route_info">ROUTE INFO</string>
+    <string name="distance_sample">21 KM</string>
+    <string name="duration_sample">ETA 30 MIN</string>
+    <string name="no_music">No music</string>
+    <string name="toyota">Drive Hub</string>
+</resources>

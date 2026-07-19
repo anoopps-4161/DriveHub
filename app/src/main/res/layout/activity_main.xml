@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <!-- SWIPE SYSTEM -->
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/viewPager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginStart="120dp"/>
+
+    <!-- LEFT DOCK -->
+    <LinearLayout
+        android:id="@+id/leftDock"
+        android:layout_width="130dp"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="#111111"
+        android:padding="6dp"
+        android:gravity="center_horizontal"
+        android:elevation="10dp">
+
+        <!-- CLOCK -->
+        <TextView
+            android:id="@+id/txtHour"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#FFFFFF"
+            android:textSize="34sp"
+            android:textStyle="bold"
+            android:layout_marginTop="6dp"/>
+
+        <TextView
+            android:id="@+id/txtMinute"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#FFFFFF"
+            android:textSize="34sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/txtDay"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#AAAAAA"
+            android:textSize="18sp"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:id="@+id/txtMonth"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#AAAAAA"
+            android:textSize="18sp"/>
+
+        <!-- 🔒 LOCK BUTTON (NEW) -->
+        <ImageView
+            android:id="@+id/btnLock"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_marginTop="16dp"
+            android:src="@android:drawable/ic_lock_lock"
+            app:tint="#FFFFFF"
+            android:background="#222222"
+            android:padding="6dp"/>
+
+        <!-- Container for dynamic dock apps -->
+        <LinearLayout
+            android:id="@+id/dockAppsContainer"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="vertical"/>
+
+        <!-- ⚙️ SETTINGS ICON (iOS-style) -->
+        <ImageView
+            android:id="@+id/btnSettingsDock"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_marginBottom="12dp"
+            android:src="@drawable/settings_icon"
+            app:tint="#FFFFFF"
+            android:background="#222222"
+            android:padding="8dp"/>
+    </LinearLayout>
+
+    <!-- DOT INDICATOR -->
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/tabDots"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="13dp"
+        app:tabIndicator="@null"
+        app:tabIndicatorHeight="0dp"
+        app:tabRippleColor="@null"
+        app:tabMode="scrollable"
+        app:tabGravity="center"
+        android:elevation="0dp"
+        android:background="@android:color/transparent"
+        app:tabBackground="@android:color/transparent"
+        app:tabIndicatorColor="@android:color/transparent"
+        app:tabIndicatorFullWidth="false"
+        app:tabPaddingStart="8dp"
+        app:tabPaddingEnd="8dp"
+        app:tabPaddingTop="4dp"
+        app:tabPaddingBottom="4dp"
+        app:tabInlineLabel="true"
+        android:backgroundTint="@android:color/transparent"/>
+
+    <!-- BLUR -->
+    <View
+        android:id="@+id/homeBlur"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#CC000000"
+        android:alpha="0"/>
+
+</FrameLayout>

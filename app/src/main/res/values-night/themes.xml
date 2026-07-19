@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.TOYOTA.Splash" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">#000000</item> <!-- No more white flash -->
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+</resources>
